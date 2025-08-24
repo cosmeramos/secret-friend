@@ -1,6 +1,6 @@
 # Amigo Secreto Alura
 
-Bem-vindo ao projeto **Amigo Secreto**, uma aplicação interativa para realizar sorteios de amigos secretos de forma simples e rápida. Este projeto foi desenvolvido como parte do "Challenge Lógica de Programação: Praticando com Desafios" da Alura.
+Bem-vindo ao projeto **Amigo Secreto**, uma aplicação interativa para realizar sorteios de amigos secretos de forma simples e rápida. Este projeto foi desenvolvido como parte do "Challenge Amigo Secreto: Praticando com Desafios" da Alura.
 
 ---
 
